@@ -28,6 +28,7 @@ This repository details the development and deployment of an end-to-end spatial 
 *   Applied **LAS Point Statistics As Raster** routines at a precise **1-meter cell resolution** to bridge the processing gap between 3D points and 2D surfaces.
 *   Generated a high-fidelity **Digital Elevation Model (DEM)** by isolation of ground returns using an `Average` cell assignment, alongside a **Digital Surface Model (DSM)** capturing canopy peaks using a `Maximum` return filter.
 *   Constructed a **Canopy Height Model (CHM)** by executing pixel-by-pixel map algebra equations within the **Raster Calculator**:
+*   
     CHM = DSM - DEM
     
 ### 4. Vector Transformation & Topological Optimization
